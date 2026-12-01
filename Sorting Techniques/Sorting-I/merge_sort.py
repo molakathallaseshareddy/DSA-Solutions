@@ -27,34 +27,32 @@ print(c)
 
 
 # merge sort / devide and merge sort
-def show(arr):
+def merge_sort(arr):
   if len(arr) <= 1:
     return arr
   mid = len(arr)//2
-  left =arr[:mid]
-  right= arr[mid:]
-  print(left, right)
-  left = show(left)
-  right = show(right)
+  left = arr[:mid]
+  right = arr[mid:]
+  left = merge_sort(left)
+  right = merge_sort(right)
   return display(left, right)
 def display(left, right):
+  value1 = 0
+  value2 = 0
   arr = []
-  d = 0
-  e = 0
   for i in range(len(left)+len(right)):
-    if d < len(left) and e <len(right):
-      if left[d] < right[e]:
-        arr.append(left[d])
-        d+=1
+    if value1 < len(left) and value2 < len(right):
+      if left[value1] < right[value2]:
+        arr.append(left[value1])
+        value1+=1
       else:
-        arr.append(right[e])
-        e+=1
-  while d <len(left):
-    arr.append(left[d])
-    d+=1
-  while e< len(right):
-    arr.append(right[e])
-    e+=1
+        arr.append(right[value2])
+        value2+=1
+  while value1 < len(left):
+    arr.append(left[value1])
+    value1+=1
+  while value2 < len(right):
+    arr.append(right[value2])
+    value2+=1
   return arr
-res = show([1,4,2,7,2,9,1])
-print(res)
+print(merge_sort([2, 4, 1, 3, 8, 4, 3, 2]))
