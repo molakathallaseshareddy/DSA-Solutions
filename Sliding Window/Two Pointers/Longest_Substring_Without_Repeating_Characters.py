@@ -28,3 +28,19 @@ class Solution:
                 c+=1
             max_count = max(max_count, c)
         return max_count
+
+# Sliding Window solution
+class Solution:
+    def lengthOfLongestSubstring(self, s: str) -> int:
+        max_count = 0
+        stg = ''
+        r = 0
+        while r < len(s):
+            if s[r] in stg:
+                stg = stg[1:]
+                continue
+            stg += s[r]
+            r+=1
+            c = len(stg)
+            max_count = max(max_count, c)
+        return max_count
