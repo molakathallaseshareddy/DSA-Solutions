@@ -29,3 +29,7 @@ for i in li:
   hash_map[i] = hash_map.get(i, 0)+1
 print(hash_map)
 print(hash_map.get(12,0))
+
+li = set(a)
+for i in li:
+  print(i, a.count(i))
