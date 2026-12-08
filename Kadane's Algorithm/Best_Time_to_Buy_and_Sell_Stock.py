@@ -1,14 +1,16 @@
-# # Best Time to Buy and Sell Stock
+# Best Time to Buy and Sell Stock
 
-# class Solution:
-#     def maxProfit(self, prices: list[int]) -> int:
-#         profit = 0
-#         for i in range(len(prices)):
-#             for j in range(i,len(prices)):
-#                 value = prices[j] - prices[i]
-#                 if 0 < value:
-#                     profit = max(value, profit)
-#         return profit
+class Solution:
+    def maxProfit(self, prices: list[int]) -> int:
+        profit = 0
+        for i in range(len(prices)):
+            for j in range(i,len(prices)):
+                value = prices[j] - prices[i]
+                if 0 < value:
+                    profit = max(value, profit)
+        return profit
+
+
         
 arr = [7, 4, 0, 3]
 k = 9
