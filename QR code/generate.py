@@ -25,5 +25,6 @@ qr_image = qr.make_image(
 # Save QR code
 qr_image.save("DCCB_QR.png")
 
+# dubugging print statements
 print("QR Code generated successfully!")
 print("File: Kurnool_DCCB_QR.png")
