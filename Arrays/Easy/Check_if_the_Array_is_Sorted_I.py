@@ -38,14 +38,3 @@ if __name__ == "__main__":
     s = Solution()
     result = s.sum([1, 2, 3, 4, 5], 5)
     print(result)
-    
-class Solution:
-    def sum(self, arr, n):
-        total_sum = 0
-        for i in range(n+1):
-            total_sum += arr[i]
-        return total_sum
-if __name__ == "__main__":
-    s = Solution()
-    result = s.sum([1, 2, 3, 4, 5], 5)
-    print(result)
