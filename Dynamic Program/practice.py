@@ -1,27 +1,27 @@
-# def fibonacci(n):
-#     dp = [0] * (n + 1)
+def fibonacci(n):
+    dp = [0] * (n + 1)
 
-#     if n >= 1:
-#         dp[1] = 1
+    if n >= 1:
+        dp[1] = 1
 
-#     for i in range(2, n + 1):
-#         dp[i] = dp[i-1] + dp[i-2]
+    for i in range(2, n + 1):
+        dp[i] = dp[i-1] + dp[i-2]
 
-#     return dp[n]
+    return dp[n]
 
-# print(fibonacci(5))
+print(fibonacci(5))
 
-# # reverse string using dynamic programming
-# def reverse_string(s):
-#     n = len(s)
-#     dp = [''] * (n + 1)
+# reverse string using dynamic programming
+def reverse_string(s):
+    n = len(s)
+    dp = [''] * (n + 1)
 
-#     for i in range(n):
-#         dp[i + 1] = s[i] + dp[i]
+    for i in range(n):
+        dp[i + 1] = s[i] + dp[i]
 
-#     return dp[n]   
-# if __name__ == "__main__":
-#     print(reverse_string("hello"))
+    return dp[n]   
+if __name__ == "__main__":
+    print(reverse_string("hello"))
 
 # This code snippet contains two functions that demonstrate dynamic programming techniques.
 def dynamic_programming_examples():
