@@ -7,4 +7,16 @@ def factorial(n):
     else:
         # Recursive case: n * factorial of (n-1)
         return n * factorial(n - 1)
-    
+
+# palindrome function checks if a given string is a palindrome using recursion
+def is_palindrome(s):
+    # Base case: if the string is empty or has one character, it's a palindrome
+    if len(s) <= 1:
+        return True
+    else:
+        # Check if the first and last characters are the same
+        if s[0] == s[-1]:
+            # Recursive case: check the substring without the first and last characters
+            return is_palindrome(s[1:-1])
+        else:
+            return False
