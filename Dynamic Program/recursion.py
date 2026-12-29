@@ -20,3 +20,13 @@ def is_palindrome(s):
             return is_palindrome(s[1:-1])
         else:
             return False
+if __name__ == "__main__":
+    # Test the factorial function
+    print("Factorial of 5:", factorial(5))  # Output: 120
+
+    # Test the is_palindrome function
+    test_string = "racecar"
+    print(f"Is '{test_string}' a palindrome?", is_palindrome(test_string))  # Output: True
+
+    test_string = "hello"
+    print(f"Is '{test_string}' a palindrome?", is_palindrome(test_string))  # Output: False
