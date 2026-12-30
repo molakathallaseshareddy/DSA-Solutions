@@ -30,3 +30,14 @@ if __name__ == "__main__":
 
     test_string = "hello"
     print(f"Is '{test_string}' a palindrome?", is_palindrome(test_string))  # Output: False
+
+# fibonacci function calculates the nth Fibonacci number using recursion
+def fibonacci(n):
+    # Base case: if n is 0 or 1, return n
+    if n == 0:
+        return 0
+    elif n == 1:
+        return 1
+    else:
+        # Recursive case: sum of the two preceding numbers
+        return fibonacci(n - 1) + fibonacci(n - 2)
